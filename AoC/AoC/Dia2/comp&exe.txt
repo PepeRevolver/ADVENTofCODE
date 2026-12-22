@@ -1,3 +1,0 @@
-g++ -Wall -o dia2 dia2.cpp
-
-./dia2
