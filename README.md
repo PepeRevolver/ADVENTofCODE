@@ -26,5 +26,5 @@ Aquí están las soluciones de los retos del *Advent of Code 2026* que hemos ele
 ## 2. Cómo compilar y ejecutar
 
 * Lo primero es colocarse en la raiz del directorio y realizar un `make` (el makefile debe estar en la raiz).
-* A continuación ejecutamos el día que queramos de esta forma: `./DiaX/diaX DireccionFichero.txt` donde X es el numero del dia, y los ficheros si estan en la raiz del directorio también mejor.
+* A continuación ejecutamos el día que queramos de esta forma: `./DiaX/diaX DireccionFichero.txt` donde X es el numero del dia, y los ficheros si estan en la raiz del directorio mejor (La ruta es mas simple).
 * Para limpiar, realizar un `make clean`
