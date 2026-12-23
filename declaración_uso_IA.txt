@@ -1,0 +1,22 @@
+============================================================================
+ADVENT OF CODE 2026 - ENTREGA 2/2
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
+============================================================================ 
+
+Grupo / Integrantes: [Pérez Borja, Josep][Villegas Fernandez, Juan][Lleonart Rodriguez, Xavi]
+
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
+[ ] NO se ha utilizado ninguna herramienta de IA. 
+[X] SÍ se ha utilizado asistencia por IA. 
+ 
+EN CASO AFIRMATIVO: 
+- Herramienta(s) usada(s): (ej. ChatGPT, GitHub Copilot) 
+	Gemini y Copilot.
+
+- Uso principal: (ej. solución de errores de sintaxis, dudas de estructuras, 
+  planteamiento de la solución, generación de código...) 
+	Dudas de estructuras, ayuda para pasar ficheros en comandos, y sobretodo correccion de posibles errores, solucion de ellos, y dudas sobre tamaños. (Mas explicado al principio de los codigos)
+ 
+Declaración (marca la casilla)
+[X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
+    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
