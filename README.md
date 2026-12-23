@@ -13,6 +13,7 @@ Aquí están las soluciones de los retos del *Advent of Code 2026* que hemos ele
 - Si entra algún ID negativo, lo paso a positivo para que no dé fallo el índice.
 - Si la tabla se llena más de la mitad, la hago más grande (`rehash`) y vuelvo a meter lo que había.
 * Al final recorro la tabla una vez para sacar los 3 números que más salen (Parte 1) y otra para los 3 que menos (Parte 2), y los multiplico. Uso `long long` porque las multiplicaciones salen grandes.
+* **Por qué lo elegí:**Elegí este día porque vi bastante claro lo de usar una tabla hash para ir contando cuántas veces sale cada ID. En vez de guardar todos los números y ordenarlos, vas leyendo el fichero y sumando 1 cada vez que te vuelve a salir el mismo.
 
 | Día 8 | `Dia8/dia8.cpp` | Divide y Vencerás | Josep Pérez |
 
