@@ -3,7 +3,7 @@
  * Uso de ia: Google Gemini.
  * Tenia dudas sobre a cuanto inicializar la tabla asi que le pregunté a que valor deberia inicializarla.
  * Tambien queria pasar el fichero por comandos en lugar de asignar uno especifico en la programacion, y no me acordaba como hacerlo asi que le pregunte que debia implementar para pasarle un fichero por comandos.
- * Por ultimo que revisara mi codigo en busca de fallos graves y me dijo que hiciera algo por si entraban numeros negativos y que hiciera un rehash por si entravan mas valores de los que puse para la tabla, gemini me ayudo a corregir esos errores.
+ * Por ultimo que revisara mi codigo en busca de fallos graves y me dijo que hiciera algo por si entraban numeros negativos y que hiciera un rehash por si entraban mas valores de los que puse para la tabla, gemini me ayudo a corregir esos errores.
 */
 
 
