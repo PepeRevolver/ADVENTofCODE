@@ -15,9 +15,9 @@ Los dias que forman parte de la entrega son el 1, el 6, el 7, y el 8. (No hemos 
 - **Porqué lo elegí:** Escogí este día para hacerlo con grafos porque observe que se podría realizar con grafos, porque cada elemento es un nodo, y las relaciones entre estas son las aristas. Así resulta mucho más directo recorrer los caminos
 
 ### Día 7- LavaFlows (Juan Villegas y Xavier Lleonart)
--**Técnica:** Árbol binario(recorrido postorden)
--**Porqué lo elegí:** Escogí este método porque observé que cada ubicación podía depender de una o dos ubicaciones anteriores, por lo que al evaluarlo en postorden resolvería primero los hijos y luego se calcula el nodo padre.
-
+- **Técnica:** Árbol binario(recorrido postorden)
+- **Porqué lo elegí:** Escogí este método porque observé que cada ubicación podía depender de una o dos ubicaciones anteriores, por lo que al evaluarlo en postorden resolvería primero los hijos y luego se calcula el nodo padre.
+  
 ### Día 8 - Word Pass (Josep Pérez)
 - **Técnica:** Divide y vencerás (búsqueda binaria recursiva).
 - **Porqué lo elegí:** En la Parte 2 piden posiciones enormes donde no cabe la cadena entera, y con este enfoque sale rápido y sin apenas memoria.
