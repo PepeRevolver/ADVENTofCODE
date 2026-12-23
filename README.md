@@ -2,6 +2,8 @@
 
 Aquí están las soluciones de los retos del *Advent of Code 2026* que hemos elegido para la asignatura. Cada día está en su carpeta, programado en C++ usando los temas vistos en clase.
 
+Los dias que forman parte de la entrega son el 1, el 6, el 7, y el 8. (No hemos encontrado ningun dia que encaje del todo con programación dinamica)
+
 ## 1. Días entregados
 
 ### Día 1 - Dusty Shed (Josep Pérez)
