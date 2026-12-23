@@ -4,11 +4,11 @@ Aquí están las soluciones de los retos del *Advent of Code 2026* que hemos ele
 
 ## 1. Días entregados
 
-## Día 1 - Dusty Shed (Josep Pérez)
+### Día 1 - Dusty Shed (Josep Pérez)
 - **Técnica:** Tablas hash (con sondeo lineal y `rehash`).
 - **Porqué lo elegí:** Elegí este día porque vi bastante claro lo de usar una tabla hash para ir contando cuántas veces sale cada ID. En vez de guardar todos los números y ordenarlos, vas leyendo el fichero y sumando 1 cada vez que te vuelve a salir el mismo.
 
-## Día 8 - Word Pass (Josep Pérez)
+### Día 8 - Word Pass (Josep Pérez)
 - **Técnica:** Divide y vencerás (búsqueda binaria recursiva).
 - **Porqué lo elegí:** En la Parte 2 piden posiciones enormes donde no cabe la cadena entera, y con este enfoque sale rápido y sin apenas memoria.
 
