@@ -4,7 +4,7 @@
     Solo tenemos la parte 1 porque no se nos ocurrio como plantear la busqueda de la X ni con la ayuda de la IA
 
     Uso de IA: Google gemini
-    Cuando me puse a plantearlo como arbol le pedi sugerencia a gemini sobre como realizarlo, dando la opción de usar la biblioteca map, porlo que acabe documentandome más sobre ella y me ayudo con dudas.
+    Cuando me puse a plantearlo como arbol le pedi sugerencia a gemini sobre como realizarlo, dando la opción de usar la biblioteca map, por lo que acabe documentandome más sobre ella y me ayudo con dudas.
     También me ayudó a como realizar que los documentos los recibiese por linea de comandos
 
 */
