@@ -1,3 +1,10 @@
+/*
+    Día 6: Resuelto con grafos
+
+    Uso de IA: Google Gemini
+    Le pedí ayuda a Gemini sobre como plantear la resolución con grafos, además de corección de errores y resolución de dudas.
+    También me ayudo a implementar la lectura de los ficheros mediante la linea de comandos
+*/
 #include <iostream>
 #include <fstream>
 #include <sstream>
